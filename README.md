@@ -1,4 +1,4 @@
-# Khater Text Editor v6.2
+# Khater Text Editor 
 
 **Khater Text Editor v6.2** is an advanced text editor built with Python and Tkinter. It supports Python, Node.js, and Java, features full Dark Mode, syntax highlighting, gutter line numbers, status bar, and an integrated console.
 
